@@ -43,3 +43,8 @@ Accuracy achieved on the models:<p>
 3.Decision Tree Regressor: Accuracy (R2 Score)-> 80.11%<p>
 4.Random Forest Regressor: Accuracy (R2 Score)->85.36%<p>
 5.XG Boost Regressor: Accuracy (R2 Score)->86.64%<p>
+
+## Contribution:
+Mohit Agarwala:- Modelling and hyperparameter tuning and assistance in deployment.<br />
+Rahul Kumar:- Major work on deployment and assistance in modelling.<br />
+Aditi Shukla:- Have done EDA, feature engineering and data cleaning.
